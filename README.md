@@ -1,6 +1,8 @@
 # tiny-server-kit
 
-Three small tools for collecting market data on a cheap server. Each one is a single file. Copy the one you need.
+Three small tools for collecting market data on a cheap server, and [the rules we follow](SMALL_SERVER_RULES.md) to keep one with 1 GB of memory alive.
+
+Each tool is a single file. Copy the one you need.
 
 Python 3.8 or newer, nothing else to install. No API keys, no orders.
 
@@ -48,7 +50,7 @@ Two crontab lines that cover most problems on a small server:
 - `flock -n` allows one copy only. Cron tries every minute, so a crashed recorder restarts by itself.
 - In a crontab, `%` must be written `\%`.
 - For jobs that should end, put `timeout 20m` in front, so a stuck one does not stay forever.
-- On a server with 1 GB of memory, check `free -m` before adding anything.
+- More in [Rules for small servers](SMALL_SERVER_RULES.md).
 
 ## Tests
 
