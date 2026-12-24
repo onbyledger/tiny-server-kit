@@ -1,5 +1,7 @@
 # tiny-server-kit
 
+[![tests](https://github.com/onbyledger/tiny-server-kit/actions/workflows/tests.yml/badge.svg)](https://github.com/onbyledger/tiny-server-kit/actions/workflows/tests.yml)
+
 Three small tools for collecting market data on a cheap server, and [the rules we follow](SMALL_SERVER_RULES.md) to keep one with 1 GB of memory alive.
 
 Each tool is a single file. Copy the one you need.
@@ -58,3 +60,5 @@ Two crontab lines that cover most problems on a small server:
 pip install pytest
 pytest
 ```
+
+*Related: [sealed-ledger](https://github.com/onbyledger/sealed-ledger), a track record built on a server like this one · [backtest-lie-detector](https://github.com/onbyledger/backtest-lie-detector)*
